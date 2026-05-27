@@ -1,0 +1,19 @@
+{
+  "name": "taka-quote-api",
+  "version": "1.0.0",
+  "description": "API Quote Programmer Indonesia",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "api",
+    "quote",
+    "programming"
+  ],
+  "author": "TakaGamod",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
